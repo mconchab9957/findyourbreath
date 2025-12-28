@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Find Your Breath</title>
+
+  <!-- Tipografías -->
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Oswald', sans-serif;
+      background-color: #f5f3ef;
+      color: #333;
+    }
+
+    /* HERO */
+    .hero {
+      padding: 100px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #f2e9dd, #e9dfd6);
+    }
+
+    .hero h1 {
+      font-family: 'Archivo Black', sans-serif; /* Similar a Cooper Black */
+      font-size: 60px;
+      margin: 0;
+      color: #2b2b2b;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 20px auto 0;
+      font-size: 20px;
+      line-height: 1.6;
+      color: #444;
+    }
+
+    /* EMPRESAS */
+    .empresas {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .empresas h2 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 40px;
+    }
+
+    .logos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 30px;
+      align-items: center;
+      padding: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .logos-grid img {
+      width: 100%;
+      max-height: 80px;
+      object-fit: contain;
+      transition: transform 0.2s;
+    }
+
+    .logos-grid img:hover {
+      transform: scale(1.05);
+    }
+
+    /* PRODUCTOS */
+    .productos {
+      padding: 60px 20px;
+      text-align: center;
+      background-color: #f0ebe6;
+    }
+
+    .productos h2 {
+      font-size: 30px;
+      letter-spacing: 2px;
+      font-weight: 700;
+    }
+
+    .productos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+      padding: 40px 0;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .producto-card {
+      background: white;
+      padding: 30px;
+      border-radius: 14px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      cursor: pointer;
+      transition: transform .2s;
+    }
+
+    .producto-card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* IMPACTO */
+    .impacto {
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    .impacto h2 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 40px;
+    }
+
+    .impacto-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .impacto-box {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .impacto-num {
+      font-size: 48px;
+      font-weight: 700;
+      color: #5b4636;
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 40px 20px;
+      text-align: center;
+      background-color: #ddd5cb;
+      font-size: 18px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Find Your Breath</h1>
+    <p>Una comunidad creada para guiar a las personas hacia el bienestar, encontrar claridad y transformación a través de prácticas de respiración conscientes.</p>
+  </section>
+
+  <!-- EMPRESAS -->
+  <section class="empresas">
+    <h2>EMPRESAS QUE HAN CONFIADO</h2>
+    <div class="logos-grid">
+      <img src="logos/parque-del-recuerdo.png" alt="Parque del Recuerdo">
+      <img src="logos/sal-lobos.png" alt="Sal Lobos">
+      <img src="logos/universidad-catolica.png" alt="Universidad Católica">
+      <img src="logos/copec.png" alt="Copec">
+      <img src="logos/mercado-libre.png" alt="Mercado Libre">
+      <img src="logos/carozzi.png" alt="Carozzi">
+    </div>
+  </section>
+
+  <!-- PRODUCTOS -->
+  <section class="productos">
+    <h2>PRODUCTOS</h2>
+    <div class="productos-grid">
+
+      <div class="producto-card" onclick="location.href='empresas.html'">
+        <h3>Empresas</h3>
+        <p>Sesiones diseñadas para equipos, liderazgo y bienestar laboral.</p>
+      </div>
+
+      <div class="producto-card" onclick="location.href='funcionales.html'">
+        <h3>Funcionales</h3>
+        <p>Respiración para energía, enfoque y regulación emocional.</p>
+      </div>
+
+      <div class="producto-card" onclick="location.href='transformacionales.html'">
+        <h3>Transformacionales</h3>
+        <p>Sesiones profundas para liberación, claridad y transformación personal.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- IMPACTO -->
+  <section class="impacto">
+    <h2>IMPACTO EN LA COMUNIDAD</h2>
+    <div class="impacto-grid">
+
+      <div class="impacto-box">
+        <div id="n1" class="impacto-num">0</div>
+        <p>Personas que han asistido a respiración</p>
+      </div>
+
+      <div class="impacto-box">
+        <div id="n2" class="impacto-num">0</div>
+        <p>Empresas que han participado</p>
+      </div>
+
+      <div class="impacto-box">
+        <div id="n3" class="impacto-num">0</div>
+        <p>Personas que han tomado Primal</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    Instagram: @findyour.breath · Teléfono: +56 9 XXXX XXXX · Mail: contacto@findyourbreath.com
+  </footer>
+
+  <!-- ANIMACIÓN DE CONTEO -->
+  <script>
+    function animateValue(id, start, end, duration) {
+      let obj = document.getElementById(id);
+      let range = end - start;
+      let startTime = null;
+
+      function step(timestamp) {
+        if (!startTime) startTime = timestamp;
+        let progress = timestamp - startTime;
+        let value = Math.min(start + Math.floor(progress / duration * range), end);
+        obj.textContent = value;
+        if (value < end) requestAnimationFrame(step);
+      }
+
+      requestAnimationFrame(step);
+    }
+
+    animateValue("n1", 0, 850, 1800);
+    animateValue("n2", 0, 20, 1800);
+    animateValue("n3", 0, 10, 1800);
+  </script>
+
+</body>
+</html>
